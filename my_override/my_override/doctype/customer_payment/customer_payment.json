@@ -1,0 +1,49 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-07-28 14:53:56.482198",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "payment_screenshot",
+  "payment_amount",
+  "remark"
+ ],
+ "fields": [
+  {
+   "fieldname": "payment_amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "\u4ed8\u6b3e\u91d1\u989d",
+   "reqd": 1
+  },
+  {
+   "fieldname": "payment_screenshot",
+   "fieldtype": "Attach",
+   "in_list_view": 1,
+   "label": "\u56de\u6b3e\u622a\u56fe",
+   "reqd": 1
+  },
+  {
+   "fieldname": "remark",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "\u5907\u6ce8"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-27 16:06:26.258543",
+ "modified_by": "Administrator",
+ "module": "My Override",
+ "name": "Customer Payment",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

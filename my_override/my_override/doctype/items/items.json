@@ -1,0 +1,61 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-05 11:08:43.607157",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "bom",
+  "item_code",
+  "plan_qty",
+  "warehouse",
+  "max_producible_qty"
+ ],
+ "fields": [
+  {
+   "fieldname": "bom",
+   "fieldtype": "Link",
+   "label": "BOM \u7f16\u53f7",
+   "options": "BOM"
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "\u6210\u54c1\u7269\u6599",
+   "options": "Item"
+  },
+  {
+   "fieldname": "plan_qty",
+   "fieldtype": "Float",
+   "label": "\u8ba1\u5212\u6570\u91cf"
+  },
+  {
+   "default": "\u4ea7\u54c1\u4ed3 - W",
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "\u6210\u54c1\u4ed3\u5e93",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "max_producible_qty",
+   "fieldtype": "Int",
+   "label": "\u6700\u5927\u53ef\u751f\u4ea7\u6570\u91cf",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-05 11:49:05.772228",
+ "modified_by": "Administrator",
+ "module": "My Override",
+ "name": "items",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

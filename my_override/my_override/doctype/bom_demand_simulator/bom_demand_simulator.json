@@ -1,0 +1,75 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-06 15:31:27.150898",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "bom",
+  "item_name",
+  "check",
+  "demand_qty",
+  "produceable_qty",
+  "shortage"
+ ],
+ "fields": [
+  {
+   "fieldname": "bom",
+   "fieldtype": "Link",
+   "label": "BOM \u5355",
+   "options": "BOM"
+  },
+  {
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "label": "\u4ea7\u54c1\u540d\u79f0"
+  },
+  {
+   "default": "0",
+   "fieldname": "check",
+   "fieldtype": "Check",
+   "label": "\u662f\u5426\u52fe\u9009"
+  },
+  {
+   "fieldname": "demand_qty",
+   "fieldtype": "Int",
+   "label": "\u9700\u6c42\u6570\u91cf"
+  },
+  {
+   "fieldname": "produceable_qty",
+   "fieldtype": "Int",
+   "label": "\u53ef\u751f\u4ea7\u6570"
+  },
+  {
+   "fieldname": "shortage",
+   "fieldtype": "JSON",
+   "label": "\u7f3a\u6599\u660e\u7ec6"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-06 15:33:31.316778",
+ "modified_by": "Administrator",
+ "module": "My Override",
+ "name": "BOM Demand Simulator",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

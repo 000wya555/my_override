@@ -1,0 +1,43 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-08 08:56:17.864051",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "\u8bbe\u5907\u540d",
+  "\u8bbe\u5907\u6570\u91cf"
+ ],
+ "fields": [
+  {
+   "fieldname": "\u8bbe\u5907\u540d",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "\u8bbe\u5907\u540d",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "\u8bbe\u5907\u6570\u91cf",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "\u8bbe\u5907\u6570\u91cf",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-08 09:01:33.454193",
+ "modified_by": "Administrator",
+ "module": "My Override",
+ "name": "xiansuozibiao",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

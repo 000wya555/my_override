@@ -1,0 +1,79 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-08-01 10:34:10.156758",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "production_plan",
+  "po_items",
+  "item_code",
+  "qty",
+  "delivery_time",
+  "uom"
+ ],
+ "fields": [
+  {
+   "fetch_from": "po_items.item_code",
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "\u7269\u6599",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "po_items.produced_qty",
+   "fieldname": "qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "\u53d1\u8d27\u6570\u91cf",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "production_plan.from_delivery_date",
+   "fieldname": "delivery_time",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "\u53d1\u8d27\u65f6\u95f4",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "item_code.stock_uom",
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "label": "\u5355\u4f4d",
+   "options": "UOM Category",
+   "reqd": 1
+  },
+  {
+   "fieldname": "production_plan",
+   "fieldtype": "Link",
+   "label": "\u751f\u4ea7\u8ba1\u5212",
+   "options": "Production Plan",
+   "reqd": 1
+  },
+  {
+   "fieldname": "po_items",
+   "fieldtype": "Link",
+   "label": "\u5173\u8054\u751f\u4ea7\u8ba1\u5212",
+   "options": "Production Plan Item",
+   "reqd": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-08-25 10:38:57.405497",
+ "modified_by": "Administrator",
+ "module": "My Override",
+ "name": "Sales Order Production Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

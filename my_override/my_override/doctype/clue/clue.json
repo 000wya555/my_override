@@ -1,0 +1,76 @@
+{
+ "actions": [],
+ "autoname": "naming_series:",
+ "creation": "2025-08-07 15:57:19.208144",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "\u7ebf\u7d22",
+  "\u7535\u8bdd",
+  "naming_series",
+  "\u5730\u5740",
+  "\u6807\u7b7e",
+  "\u8bbe\u5907\u8be6\u60c5"
+ ],
+ "fields": [
+  {
+   "fieldname": "\u7ebf\u7d22",
+   "fieldtype": "Data",
+   "label": "\u7ebf\u7d22"
+  },
+  {
+   "fieldname": "\u7535\u8bdd",
+   "fieldtype": "Data",
+   "label": "\u7535\u8bdd"
+  },
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "\u547d\u540d",
+   "options": "00000"
+  },
+  {
+   "fieldname": "\u5730\u5740",
+   "fieldtype": "Data",
+   "label": "\u5730\u5740"
+  },
+  {
+   "fieldname": "\u6807\u7b7e",
+   "fieldtype": "Data",
+   "label": "\u6807\u7b7e"
+  },
+  {
+   "fieldname": "\u8bbe\u5907\u8be6\u60c5",
+   "fieldtype": "Table",
+   "label": "\u8bbe\u5907\u8be6\u60c5",
+   "options": "xiansuozibiao"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-08-08 09:00:35.198730",
+ "modified_by": "Administrator",
+ "module": "My Override",
+ "name": "clue",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

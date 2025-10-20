@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-01 17:25:58.511438",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "sales_order",
+  "name_1",
+  "contact_method_1",
+  "time_1",
+  "amount_1",
+  "amount_2",
+  "equipment_number_1",
+  "remarks_1"
+ ],
+ "fields": [
+  {
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "label": "Sales Order",
+   "options": "Sales Order"
+  },
+  {
+   "fieldname": "name_1",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "\u59d3\u540d"
+  },
+  {
+   "fieldname": "contact_method_1",
+   "fieldtype": "Data",
+   "label": "\u8054\u7cfb\u65b9\u5f0f"
+  },
+  {
+   "fieldname": "amount_1",
+   "fieldtype": "Float",
+   "label": "\u603b\u91d1\u989d"
+  },
+  {
+   "fieldname": "equipment_number_1",
+   "fieldtype": "Data",
+   "label": "\u8bbe\u5907\u7f16\u53f7"
+  },
+  {
+   "fieldname": "remarks_1",
+   "fieldtype": "Small Text",
+   "label": "\u5907\u6ce8"
+  },
+  {
+   "fieldname": "amount_2",
+   "fieldtype": "Float",
+   "label": "\u6bcf\u65e5\u91d1\u989d"
+  },
+  {
+   "fieldname": "time_1",
+   "fieldtype": "Float",
+   "label": "\u65f6\u95f4\u6bb5"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-09-17 16:22:09.698257",
+ "modified_by": "Administrator",
+ "module": "My Override",
+ "name": "Sales Order Simple Info",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

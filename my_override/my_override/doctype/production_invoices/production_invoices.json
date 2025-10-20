@@ -1,0 +1,134 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-09-05 10:17:43.102949",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "sales_order",
+  "\u5ba2\u6237",
+  "\u8054\u7cfb\u65b9\u5f0f",
+  "\u5730\u5740",
+  "column_break_jzeg",
+  "kuaidi_1",
+  "fahuozhaopian_1",
+  "section_break_btsu",
+  "production_table",
+  "remark",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "production_table",
+   "fieldtype": "Table",
+   "label": "\u751f\u4ea7\u8868",
+   "options": "Production order_1"
+  },
+  {
+   "fetch_from": "sales_order.customer",
+   "fieldname": "\u5ba2\u6237",
+   "fieldtype": "Link",
+   "label": "\u5ba2\u6237",
+   "options": "Customer"
+  },
+  {
+   "fetch_from": "sales_order.custom_customer_address",
+   "fieldname": "\u5730\u5740",
+   "fieldtype": "Data",
+   "label": "\u5730\u5740",
+   "options": "Sales Order"
+  },
+  {
+   "fetch_from": "sales_order.custom_customer_contact",
+   "fieldname": "\u8054\u7cfb\u65b9\u5f0f",
+   "fieldtype": "Data",
+   "label": "\u8054\u7cfb\u65b9\u5f0f",
+   "options": "Sales Order"
+  },
+  {
+   "fieldname": "column_break_jzeg",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_btsu",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fetch_from": "sales_order.remark",
+   "fieldname": "remark",
+   "fieldtype": "Small Text",
+   "label": "\u5907\u6ce8"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Production invoices",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "sales_order",
+   "fieldtype": "Link",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Sales Order",
+   "options": "Sales Order",
+   "reqd": 1
+  },
+  {
+   "fieldname": "kuaidi_1",
+   "fieldtype": "Table",
+   "label": "\u5feb\u9012\u5355\u53f7",
+   "options": "Express delivery"
+  },
+  {
+   "fieldname": "fahuozhaopian_1",
+   "fieldtype": "Table",
+   "label": "\u53d1\u8d27\u7167\u7247",
+   "options": "Shipping photos"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2025-09-22 00:05:55.763558",
+ "modified_by": "Administrator",
+ "module": "My Override",
+ "name": "Production invoices",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Sales User",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
